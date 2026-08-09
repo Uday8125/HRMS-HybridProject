@@ -10,5 +10,3 @@ After(async () => {
         await CommonUtils.browser.close();
     }
 });
-
-
