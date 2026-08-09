@@ -41,16 +41,16 @@ export class CommonUtils {
         switch (browserName) {
 
             case "firefox":
-                this.browser = await firefox.launch({ headless: true });
+                this.browser = await firefox.launch({ headless: false });
                 break;
 
             case "chromium":
-                this.browser = await chromium.launch({ headless: true });
+                this.browser = await chromium.launch({ headless: false });
                 break;
 
             default:
                 console.log("Invalid browser name. Launching Chromium by default...");
-                this.browser = await chromium.launch({ headless: true });
+                this.browser = await chromium.launch({ headless: false });
                 break;
         }
 
